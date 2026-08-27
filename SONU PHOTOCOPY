@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sonu Photocopy | Jehanabad</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#111827;
+}
+
+/* HEADER */
+header{
+    position:sticky;
+    top:0;
+    z-index:999;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:16px 6%;
+
+    background:#071a3d;
+    box-shadow:0 5px 25px rgba(0,0,0,.2);
+}
+
+.logo{
+    color:#fff;
+    font-size:25px;
+    font-weight:900;
+}
+
+.logo span{
+    color:#ffd43b;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:22px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd43b;
+}
+
+/* HERO */
+.hero{
+    min-height:620px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:40px;
+
+    padding:80px 7%;
+
+    color:#fff;
+
+    background:
+    radial-gradient(circle at 80% 20%,rgba(42,119,255,.35),transparent 30%),
+    linear-gradient(135deg,#03122d,#0d47a1);
+}
+
+.hero-content{
+    max-width:680px;
+}
+
+.badge{
+    display:inline-block;
+    padding:9px 17px;
+    margin-bottom:20px;
+
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:50px;
+
+    color:#ffd43b;
+    background:rgba(255,255,255,.08);
+
+    font-weight:bold;
+}
+
+.hero h1{
+    font-size:58px;
+    line-height:1.05;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#ffd43b;
+}
+
+.hero p{
+    font-size:19px;
+    line-height:1.7;
+    color:#e5e7eb;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 24px;
+
+    border:none;
+    border-radius:11px;
+
+    text-decoration:none;
+    font-weight:bold;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.yellow{
+    background:#ffd43b;
+    color:#071a3d;
+}
+
+.white{
+    background:#fff;
+    color:#0d47a1;
+    margin-left:8px;
+}
+
+/* HERO CARD */
+.hero-card{
+    width:370px;
+
+    padding:35px;
+
+    background:#fff;
+    color:#111827;
+
+    border-radius:25px;
+
+    box-shadow:0 25px 70px rgba(0,0,0,.4);
+}
+
+.hero-card h2{
+    margin-bottom:12px;
+}
+
+.big-price{
+    font-size:75px;
+    color:#0d47a1;
+    font-weight:900;
+}
+
+.hero-card p{
+    color:#6b7280;
+    margin:9px 0;
+}
+
+/* SECTIONS */
+section{
+    padding:75px 7%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-title h2{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#6b7280;
+}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.service{
+    background:#fff;
+
+    padding:28px 20px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    border:1px solid #e5e7eb;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+    transition:.3s;
+}
+
+.service:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+}
+
+.service-icon{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.service h3{
+    margin-bottom:8px;
+}
+
+.service p{
+    color:#6b7280;
+    margin-bottom:12px;
+}
+
+.service-price{
+    color:#0d47a1;
+    font-weight:900;
+    font-size:21px;
+}
+
+/* PRICES */
+.price-section{
+    background:#edf4ff;
+}
+
+.prices{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.price-card{
+    background:#fff;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+    border-top:5px solid #0d47a1;
+}
+
+.price-card h3{
+    margin-bottom:15px;
+}
+
+.price-number{
+    color:#0d47a1;
+    font-size:42px;
+    font-weight:900;
+}
+
+.price-card small{
+    color:#6b7280;
+}
+
+/* ORDER */
+.order-section{
+    background:#f8fafc;
+}
+
+.order-box{
+    max-width:950px;
+    margin:auto;
+
+    padding:38px;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+.full{
+    grid-column:1/-1;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#0d47a1;
+}
+
+textarea{
+    height:100px;
+    resize:vertical;
+}
+
+.total{
+    margin-top:10px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:22px;
+
+    background:#071a3d;
+
+    color:#fff;
+
+    border-radius:15px;
+}
+
+.total-price{
+    color:#ffd43b;
+    font-size:35px;
+    font-weight:900;
+}
+
+/* FEATURES */
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.feature{
+    background:#fff;
+
+    padding:28px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 30px rgba(0,0,0,.06);
+}
+
+.feature h3{
+    margin-bottom:10px;
+}
+
+.feature p{
+    color:#6b7280;
+    line-height:1.6;
+}
+
+/* PAYMENT */
+.payment{
+    background:#071a3d;
+    color:#fff;
+    text-align:center;
+}
+
+.payment .section-title p{
+    color:#d1d5db;
+}
+
+.upi-box{
+    max-width:500px;
+
+    margin:auto;
+
+    padding:35px;
+
+    background:#fff;
+
+    color:#111827;
+
+    border-radius:22px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+
+.upi-id{
+    margin:20px 0;
+
+    padding:16px;
+
+    background:#f1f5f9;
+
+    border-radius:10px;
+
+    font-size:19px;
+
+    font-weight:bold;
+}
+
+/* CONTACT */
+.contact-box{
+    max-width:750px;
+
+    margin:auto;
+
+    padding:35px;
+
+    background:#fff;
+
+    text-align:center;
+
+    border-radius:22px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+}
+
+.contact-box p{
+    margin:12px;
+    color:#6b7280;
+}
+
+/* FOOTER */
+footer{
+    padding:40px 7%;
+
+    background:#020d21;
+
+    color:#fff;
+
+    text-align:center;
+}
+
+footer span{
+    color:#ffd43b;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+
+    right:22px;
+    bottom:22px;
+
+    width:62px;
+    height:62px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#25d366;
+
+    color:#fff;
+
+    border-radius:50%;
+
+    text-decoration:none;
+
+    font-size:29px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+
+    z-index:9999;
+}
+
+/* MOBILE */
+@media(max-width:950px){
+
+    .services,
+    .prices{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-card{
+        width:100%;
+        max-width:400px;
+    }
+}
+
+@media(max-width:650px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav a{
+        margin:0 6px;
+        font-size:13px;
+    }
+
+    .hero{
+        padding:55px 5%;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    section{
+        padding:55px 5%;
+    }
+
+    .services,
+    .prices,
+    .features,
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .full{
+        grid-column:auto;
+    }
+
+    .order-box{
+        padding:22px;
+    }
+
+    .white{
+        margin-left:0;
+        margin-top:10px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        SONU <span>PHOTOCOPY</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#prices">Price</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="badge">
+            ⚡ JEHANABAD'S AFFORDABLE PRINTING SERVICE
+        </div>
+
+        <h1>
+            Xerox & Print
+            <span>Starting ₹1</span>
+        </h1>
+
+        <p>
+            Single sheet Xerox ya B&W Print sirf ₹1.
+            Colour Print ₹5/page, Lamination ₹10 aur
+            Spiral Binding ₹20.
+        </p>
+
+        <a href="#order" class="btn yellow">
+            🖨️ ORDER NOW
+        </a>
+
+        <a href="#prices" class="btn white">
+            💰 VIEW PRICE
+        </a>
+
+    </div>
+
+
+    <div class="hero-card">
+
+        <h2>🔥 BEST PRICE</h2>
+
+        <div class="big-price">
+            ₹1
+        </div>
+
+        <p>
+            Single Sheet Xerox / B&W Print
+        </p>
+
+        <hr style="margin:20px 0">
+
+        <p>✓ Fast Printing</p>
+        <p>✓ Quality Service</p>
+        <p>✓ WhatsApp Order</p>
+        <p>✓ Affordable Price</p>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services">
+
+    <div class="section-title">
+
+        <h2>Our Services</h2>
+
+        <p>
+            All your printing needs at one place
+        </p>
+
+    </div>
+
+
+    <div class="services">
+
+
+        <div class="service">
+
+            <div class="service-icon">📄</div>
+
+            <h3>
+                Xerox / B&W Print
+            </h3>
+
+            <p>
+                Single Sheet
+            </p>
+
+            <div class="service-price">
+                ₹1 / Sheet
+            </div>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">🎨</div>
+
+            <h3>
+                Colour Print
+            </h3>
+
+            <p>
+                High Quality
+            </p>
+
+            <div class="service-price">
+                ₹5 / Page
+            </div>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">🛡️</div>
+
+            <h3>
+                Lamination
+            </h3>
+
+            <p>
+                Document Protection
+            </p>
+
+            <div class="service-price">
+                ₹10
+            </div>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">📚</div>
+
+            <h3>
+                Spiral Binding
+            </h3>
+
+            <p>
+                Notes & Projects
+            </p>
+
+            <div class="service-price">
+                ₹20
+            </div>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">📷</div>
+
+            <h3>
+                Passport Photo
+            </h3>
+
+            <p>
+                Photo Printing
+            </p>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">📑</div>
+
+            <h3>
+                Scanning
+            </h3>
+
+            <p>
+                Document Scanning
+            </p>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">🪪</div>
+
+            <h3>
+                ID Card
+            </h3>
+
+            <p>
+                Professional ID Card
+            </p>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">💻</div>
+
+            <h3>
+                Computer Repair
+            </h3>
+
+            <p>
+                PC & Printer Repair
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PRICE -->
+
+<section class="price-section" id="prices">
+
+    <div class="section-title">
+
+        <h2>
+            💰 Simple Pricing
+        </h2>
+
+        <p>
+            No confusion. Clear prices.
+        </p>
+
+    </div>
+
+
+    <div class="prices">
+
+
+        <div class="price-card">
+
+            <h3>
+                Xerox / B&W
+            </h3>
+
+            <div class="price-number">
+                ₹1
+            </div>
+
+            <small>
+                Per Sheet
+            </small>
+
+        </div>
+
+
+        <div class="price-card">
+
+            <h3>
+                Colour Print
+            </h3>
+
+            <div class="price-number">
+                ₹5
+            </div>
+
+            <small>
+                Per Page
+            </small>
+
+        </div>
+
+
+        <div class="price-card">
+
+            <h3>
+                Lamination
+            </h3>
+
+            <div class="price-number">
+                ₹10
+            </div>
+
+            <small>
+                Per Document
+            </small>
+
+        </div>
+
+
+        <div class="price-card">
+
+            <h3>
+                Spiral Binding
+            </h3>
+
+            <div class="price-number">
+                ₹20
+            </div>
+
+            <small>
+                Per Binding
+            </small>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ORDER -->
+
+<section class="order-section" id="order">
+
+    <div class="section-title">
+
+        <h2>
+            🖨️ Online Print Order
+        </h2>
+
+        <p>
+            Order details fill karein aur WhatsApp par bhejein
+        </p>
+
+    </div>
+
+
+    <div class="order-box">
+
+        <div class="form-grid">
+
+
+            <div class="form-group">
+
+                <label>
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your name"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Mobile Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="mobile"
+                    placeholder="Mobile number"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Select Service
+                </label>
+
+                <select
+                    id="service"
+                    onchange="calculateOrder()"
+                >
+
+                    <option value="1">
+                        Xerox / B&W Print - ₹1
+                    </option>
+
+                    <option value="5">
+                        Colour Print - ₹5
+                    </option>
+
+                    <option value="10">
+                        Lamination - ₹10
+                    </option>
+
+                    <option value="20">
+                        Spiral Binding - ₹20
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Quantity
+                </label>
+
+                <input
+                    type="number"
+                    id="quantity"
+                    value="1"
+                    min="1"
+                    oninput="calculateOrder()"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Paper Size
+                </label>
+
+                <select id="paper">
+
+                    <option>A4</option>
+
+                    <option>A3</option>
+
+                    <option>Legal</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Print Side
+                </label>
+
+                <select id="side">
+
+                    <option>
+                        Single Side
+                    </option>
+
+                    <option>
+                        Both Side
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group full">
+
+                <label>
+                    Select PDF / Image
+                </label>
+
+                <input
+                    type="file"
+                    id="file"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                >
+
+            </div>
+
+
+            <div class="form-group full">
+
+                <label>
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    placeholder="Any special instruction..."
+                ></textarea>
+
+            </div>
+
+        </div>
+
+
+        <div class="total">
+
+            <span>
+                TOTAL AMOUNT
+            </span>
+
+            <span
+                class="total-price"
+                id="totalPrice"
+            >
+                ₹1
+            </span>
+
+        </div>
+
+
+        <br>
+
+
+        <button
+            class="btn yellow"
+            style="width:100%;"
+            onclick="sendOrder()"
+        >
+
+            📲 SEND ORDER ON WHATSAPP
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section>
+
+    <div class="section-title">
+
+        <h2>
+            ⭐ Why Sonu Photocopy?
+        </h2>
+
+        <p>
+            Affordable, fast and reliable
+        </p>
+
+    </div>
+
+
+    <div class="features">
+
+
+        <div class="feature">
+
+            <h3>
+                💰 ₹1 Xerox
+            </h3>
+
+            <p>
+                Single sheet Xerox / B&W print
+                starting at just ₹1.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <h3>
+                ⚡ Fast Service
+            </h3>
+
+            <p>
+                Quick printing and digital services
+                for your daily needs.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <h3>
+                📱 WhatsApp Order
+            </h3>
+
+            <p>
+                File aur order details WhatsApp
+                ke through bhej sakte hain.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <h3>
+                🎨 Colour Print
+            </h3>
+
+            <p>
+                Quality colour printing at
+                ₹5 per page.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <h3>
+                📚 Spiral Binding
+            </h3>
+
+            <p>
+                Notes aur projects ke liye
+                spiral binding ₹20.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <h3>
+                🛡️ Lamination
+            </h3>
+
+            <p>
+                Documents ko protect karne ke liye
+                lamination ₹10.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PAYMENT -->
+
+<section class="payment">
+
+    <div class="section-title">
+
+        <h2>
+            💳 UPI Payment
+        </h2>
+
+        <p>
+            Easy digital payment
+        </p>
+
+    </div>
+
+
+    <div class="upi-box">
+
+        <h2>
+            SONU PHOTOCOPY
+        </h2>
+
+        <div class="upi-id">
+            9931356141@ybl
+        </div>
+
+        <p>
+            Payment karne ke baad transaction
+            details WhatsApp par bhej dein.
+        </p>
+
+        <br>
+
+        <button
+            class="btn yellow"
+            onclick="copyUPI()"
+        >
+            📋 COPY UPI ID
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="section-title">
+
+        <h2>
+            📍 Contact Us
+        </h2>
+
+        <p>
+            Sonu Photocopy - Jehanabad, Bihar
+        </p>
+
+    </div>
+
+
+    <div class="contact-box">
+
+        <h2>
+            SONU PHOTOCOPY
+        </h2>
+
+        <p>
+            📍 Jehanabad, Bihar
+        </p>
+
+        <p>
+            📞 +91 9931356141
+        </p>
+
+        <p>
+            🖨️ Xerox | Printing | Scanning
+        </p>
+
+        <p>
+            🛡️ Lamination | 📚 Spiral Binding
+        </p>
+
+        <br>
+
+        <a
+            href="https://wa.me/919931356141"
+            target="_blank"
+            class="btn yellow"
+        >
+            💬 WHATSAPP US
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>
+        SONU <span>PHOTOCOPY</span>
+    </h2>
+
+    <p style="margin-top:12px;">
+        Xerox • Printing • Scanning • Lamination • Spiral Binding
+    </p>
+
+    <p style="margin-top:15px;">
+        © 2026 Sonu Photocopy | Jehanabad, Bihar
+    </p>
+
+</footer>
+
+
+<!-- WHATSAPP BUTTON -->
+
+<a
+    href="https://wa.me/919931356141"
+    target="_blank"
+    class="whatsapp"
+>
+    💬
+</a>
+
+
+<script>
+
+/* PRICE CALCULATOR */
+
+function calculateOrder(){
+
+    let price =
+        Number(
+            document.getElementById("service").value
+        );
+
+    let quantity =
+        Number(
+            document.getElementById("quantity").value
+        );
+
+    if(quantity < 1){
+        quantity = 1;
+    }
+
+    let total =
+        price * quantity;
+
+    document.getElementById("totalPrice").innerText =
+        "₹" + total;
+}
+
+
+/* WHATSAPP ORDER */
+
+function sendOrder(){
+
+    let name =
+        document.getElementById("name").value.trim();
+
+    let mobile =
+        document.getElementById("mobile").value.trim();
+
+    let serviceSelect =
+        document.getElementById("service");
+
+    let service =
+        serviceSelect.options[
+            serviceSelect.selectedIndex
+        ].text;
+
+    let quantity =
+        document.getElementById("quantity").value;
+
+    let paper =
+        document.getElementById("paper").value;
+
+    let side =
+        document.getElementById("side").value;
+
+    let message =
+        document.getElementById("message").value.trim();
+
+    let file =
+        document.getElementById("file").files[0];
+
+
+    if(name === ""){
+
+        alert(
+            "Please apna naam enter karein."
+        );
+
+        return;
+    }
+
+
+    if(mobile === ""){
+
+        alert(
+            "Please mobile number enter karein."
+        );
+
+        return;
+    }
+
+
+    let price =
+        Number(
+            document.getElementById("service").value
+        );
+
+
+    let total =
+        price * Number(quantity);
+
+
+    let fileName =
+        file
+        ? file.name
+        : "File WhatsApp par bhejunga";
+
+
+    let messageText =
+`🖨️ SONU PHOTOCOPY - NEW ORDER
+
+👤 Name: ${name}
+
+📱 Mobile: ${mobile}
+
+📄 Service: ${service}
+
+🔢 Quantity: ${quantity}
+
+📐 Paper Size: ${paper}
+
+↔️ Side: ${side}
+
+💰 TOTAL: ₹${total}
+
+📎 File: ${fileName}
+
+📝 Message:
+${message || "No extra message"}
+
+━━━━━━━━━━━━━━━━
+SONU PHOTOCOPY
+JEHANABAD, BIHAR
+━━━━━━━━━━━━━━━━`;
+
+
+    let whatsappNumber =
+        "919931356141";
+
+
+    let url =
+        "https://wa.me/" +
+        whatsappNumber +
+        "?text=" +
+        encodeURIComponent(messageText);
+
+
+    window.open(
+        url,
+        "_blank"
+    );
+
+}
+
+
+/* COPY UPI */
+
+function copyUPI(){
+
+    navigator.clipboard.writeText(
+        "9931356141@ybl"
+    );
+
+    alert(
+        "UPI ID copied successfully!"
+    );
+
+}
+
+
+calculateOrder();
+
+</script>
+
+</body>
+</html>
